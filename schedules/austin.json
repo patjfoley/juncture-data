@@ -7,7 +7,7 @@
     "lon": -97.7431
   },
   "radiusKm": 40.0,
-  "generatedAt": "2026-12-04T10:15:08+00:00",
+  "generatedAt": "2026-12-04T20:44:05+00:00",
   "venues": [
     {
       "id": "austin/practice-yoga-austin",
@@ -61,7 +61,7 @@
           "start": "2026-12-04T09:00:00-06:00",
           "end": "2026-12-04T10:00:00-06:00",
           "instructor": "Afton Carraway",
-          "spotsLeft": 35,
+          "spotsLeft": 25,
           "capacity": 38,
           "bookingURL": "https://momence.com/s/146198600",
           "kind": "class"
@@ -72,7 +72,7 @@
           "start": "2026-12-04T10:30:00-06:00",
           "end": "2026-12-04T11:30:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 31,
+          "spotsLeft": 3,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127179838",
           "kind": "class"
@@ -83,7 +83,7 @@
           "start": "2026-12-04T12:00:00-06:00",
           "end": "2026-12-04T13:00:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 34,
+          "spotsLeft": 24,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127182767",
           "kind": "class"
@@ -94,7 +94,7 @@
           "start": "2026-12-04T13:15:00-06:00",
           "end": "2026-12-04T14:15:00-06:00",
           "instructor": "Geannie Laura",
-          "spotsLeft": 38,
+          "spotsLeft": 34,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127184437",
           "kind": "class"
@@ -104,8 +104,8 @@
           "name": "Vinyasa",
           "start": "2026-12-04T16:30:00-06:00",
           "end": "2026-12-04T17:30:00-06:00",
-          "instructor": "Vanush Von Love",
-          "spotsLeft": 37,
+          "instructor": "Rey Cardenas",
+          "spotsLeft": 31,
           "capacity": 40,
           "bookingURL": "https://momence.com/s/135328145",
           "kind": "class"
@@ -160,7 +160,7 @@
           "start": "2026-12-05T10:30:00-06:00",
           "end": "2026-12-05T11:30:00-06:00",
           "instructor": "Marnie Castor",
-          "spotsLeft": 45,
+          "spotsLeft": 38,
           "capacity": 52,
           "bookingURL": "https://momence.com/s/127215306",
           "kind": "class"
@@ -204,7 +204,7 @@
           "start": "2026-12-06T09:00:00-06:00",
           "end": "2026-12-06T10:00:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 33,
+          "spotsLeft": 32,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127234779",
           "kind": "class"
@@ -215,7 +215,7 @@
           "start": "2026-12-06T10:30:00-06:00",
           "end": "2026-12-06T11:30:00-06:00",
           "instructor": "Laura DeBolt",
-          "spotsLeft": 40,
+          "spotsLeft": 41,
           "capacity": 45,
           "bookingURL": "https://momence.com/s/127236805",
           "kind": "class"
@@ -225,7 +225,7 @@
           "name": "Vinyasa",
           "start": "2026-12-06T12:00:00-06:00",
           "end": "2026-12-06T13:00:00-06:00",
-          "instructor": "Sam Pullen",
+          "instructor": "Gil Perez",
           "spotsLeft": 35,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127239262",
@@ -479,7 +479,7 @@
           "start": "2026-12-09T13:15:00-06:00",
           "end": "2026-12-09T14:15:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127408120",
           "kind": "class"
@@ -626,7 +626,7 @@
           "start": "2026-12-05T09:15:00-06:00",
           "end": "2026-12-05T10:00:00-06:00",
           "instructor": "Chelsea Moore",
-          "spotsLeft": 0,
+          "spotsLeft": 1,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/139018989",
           "kind": "class"
@@ -637,7 +637,7 @@
           "start": "2026-12-06T08:15:00-06:00",
           "end": "2026-12-06T09:00:00-06:00",
           "instructor": "Alexa Ball",
-          "spotsLeft": 3,
+          "spotsLeft": 4,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/138714085",
           "kind": "class"
