@@ -7,7 +7,7 @@
     "lon": -97.7431
   },
   "radiusKm": 40.0,
-  "generatedAt": "2026-12-06T13:22:26+00:00",
+  "generatedAt": "2026-12-06T22:45:45+00:00",
   "venues": [
     {
       "id": "austin/practice-yoga-austin",
@@ -28,7 +28,7 @@
           "start": "2026-12-06T07:45:00-06:00",
           "end": "2026-12-06T08:45:00-06:00",
           "instructor": "Siara Morrow",
-          "spotsLeft": 36,
+          "spotsLeft": 35,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127232054",
           "kind": "class"
@@ -39,7 +39,7 @@
           "start": "2026-12-06T09:00:00-06:00",
           "end": "2026-12-06T10:00:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 9,
+          "spotsLeft": 0,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127234779",
           "kind": "class"
@@ -50,7 +50,7 @@
           "start": "2026-12-06T10:30:00-06:00",
           "end": "2026-12-06T11:30:00-06:00",
           "instructor": "Laura DeBolt",
-          "spotsLeft": 38,
+          "spotsLeft": 25,
           "capacity": 45,
           "bookingURL": "https://momence.com/s/127236805",
           "kind": "class"
@@ -61,7 +61,7 @@
           "start": "2026-12-06T12:00:00-06:00",
           "end": "2026-12-06T13:00:00-06:00",
           "instructor": "Gil Perez",
-          "spotsLeft": 34,
+          "spotsLeft": 20,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127239262",
           "kind": "class"
@@ -72,7 +72,7 @@
           "start": "2026-12-06T18:00:00-06:00",
           "end": "2026-12-06T19:00:00-06:00",
           "instructor": "Gil Perez",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127252120",
           "kind": "class"
@@ -83,7 +83,7 @@
           "start": "2026-12-06T19:30:00-06:00",
           "end": "2026-12-06T20:30:00-06:00",
           "instructor": "Jess Zarowitz",
-          "spotsLeft": 38,
+          "spotsLeft": 34,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127254289",
           "kind": "class"
@@ -105,7 +105,7 @@
           "start": "2026-12-07T09:00:00-06:00",
           "end": "2026-12-07T10:00:00-06:00",
           "instructor": "Afton Carraway",
-          "spotsLeft": 37,
+          "spotsLeft": 35,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127278344",
           "kind": "class"
@@ -281,7 +281,7 @@
           "start": "2026-12-09T09:00:00-06:00",
           "end": "2026-12-09T10:00:00-06:00",
           "instructor": "Sam Pullen",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127393624",
           "kind": "class"
@@ -303,7 +303,7 @@
           "start": "2026-12-09T12:00:00-06:00",
           "end": "2026-12-09T13:00:00-06:00",
           "instructor": "Rey Cardenas",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127404199",
           "kind": "class"
@@ -336,7 +336,7 @@
           "start": "2026-12-09T18:00:00-06:00",
           "end": "2026-12-09T19:15:00-06:00",
           "instructor": "Diana Paschal",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127422142",
           "kind": "class"
@@ -457,7 +457,7 @@
           "start": "2026-12-11T09:00:00-06:00",
           "end": "2026-12-11T10:00:00-06:00",
           "instructor": "Afton Carraway",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 38,
           "bookingURL": "https://momence.com/s/146198602",
           "kind": "class"
@@ -468,7 +468,7 @@
           "start": "2026-12-11T10:30:00-06:00",
           "end": "2026-12-11T11:30:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127553477",
           "kind": "class"
@@ -681,7 +681,7 @@
           "start": "2026-12-12T09:15:00-06:00",
           "end": "2026-12-12T10:00:00-06:00",
           "instructor": "Laura Griffith",
-          "spotsLeft": 8,
+          "spotsLeft": 4,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/139018990",
           "kind": "class"
