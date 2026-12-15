@@ -7,7 +7,7 @@
     "lon": -97.7431
   },
   "radiusKm": 40.0,
-  "generatedAt": "2026-12-14T06:23:43+00:00",
+  "generatedAt": "2026-12-15T04:59:53+00:00",
   "venues": [
     {
       "id": "austin/practice-yoga-austin",
@@ -23,100 +23,12 @@
       "openGym": [],
       "sessions": [
         {
-          "id": "austin/practice-yoga-austin/127619420",
-          "name": "Vinyasa",
-          "start": "2026-12-13T18:00:00-06:00",
-          "end": "2026-12-13T19:00:00-06:00",
-          "instructor": "Geannie Laura",
-          "spotsLeft": 33,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/127619420",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/127621988",
-          "name": "Yin",
-          "start": "2026-12-13T19:30:00-06:00",
-          "end": "2026-12-13T20:30:00-06:00",
-          "instructor": "Jess Zarowitz",
-          "spotsLeft": 31,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/127621988",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/127640757",
-          "name": "Vinyasa",
-          "start": "2026-12-14T07:15:00-06:00",
-          "end": "2026-12-14T08:15:00-06:00",
-          "instructor": "Hannah Finnegan",
-          "spotsLeft": 36,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/127640757",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/127644459",
-          "name": "Vinyasa",
-          "start": "2026-12-14T09:00:00-06:00",
-          "end": "2026-12-14T10:00:00-06:00",
-          "instructor": "Afton Carraway",
-          "spotsLeft": 35,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/127644459",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/127648199",
-          "name": "ALIGN",
-          "start": "2026-12-14T10:30:00-06:00",
-          "end": "2026-12-14T11:30:00-06:00",
-          "instructor": "Afton Carraway",
-          "spotsLeft": 38,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/127648199",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/127652448",
-          "name": "Vinyasa II",
-          "start": "2026-12-14T12:00:00-06:00",
-          "end": "2026-12-14T13:00:00-06:00",
-          "instructor": "Afton Carraway",
-          "spotsLeft": 35,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/127652448",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/127658474",
-          "name": "Supine Somatics",
-          "start": "2026-12-14T13:15:00-06:00",
-          "end": "2026-12-14T14:30:00-06:00",
-          "instructor": "Sam Pullen",
-          "spotsLeft": 36,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/127658474",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/127675289",
-          "name": "Vinyasa",
-          "start": "2026-12-14T16:30:00-06:00",
-          "end": "2026-12-14T17:30:00-06:00",
-          "instructor": "Geannie Laura",
-          "spotsLeft": 39,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/127675289",
-          "kind": "class"
-        },
-        {
           "id": "austin/practice-yoga-austin/127686845",
           "name": "Vinyasa",
           "start": "2026-12-14T18:00:00-06:00",
           "end": "2026-12-14T19:00:00-06:00",
           "instructor": "Laura DeBolt",
-          "spotsLeft": 37,
+          "spotsLeft": 19,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127686845",
           "kind": "class"
@@ -127,7 +39,7 @@
           "start": "2026-12-14T19:30:00-06:00",
           "end": "2026-12-14T20:30:00-06:00",
           "instructor": "Taylor Charbonneau",
-          "spotsLeft": 37,
+          "spotsLeft": 32,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127690664",
           "kind": "class"
@@ -138,7 +50,7 @@
           "start": "2026-12-15T07:15:00-06:00",
           "end": "2026-12-15T08:15:00-06:00",
           "instructor": "Gabrielle Blades",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127708548",
           "kind": "class"
@@ -149,7 +61,7 @@
           "start": "2026-12-15T09:00:00-06:00",
           "end": "2026-12-15T10:00:00-06:00",
           "instructor": "Ari Stiles",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127714066",
           "kind": "class"
@@ -160,7 +72,7 @@
           "start": "2026-12-15T10:30:00-06:00",
           "end": "2026-12-15T11:30:00-06:00",
           "instructor": "Siara Morrow",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127718147",
           "kind": "class"
@@ -171,7 +83,7 @@
           "start": "2026-12-15T12:00:00-06:00",
           "end": "2026-12-15T13:00:00-06:00",
           "instructor": "Kate Ruano",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127722880",
           "kind": "class"
@@ -204,7 +116,7 @@
           "start": "2026-12-15T18:00:00-06:00",
           "end": "2026-12-15T19:15:00-06:00",
           "instructor": "Marnie Castor",
-          "spotsLeft": 30,
+          "spotsLeft": 26,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127743981",
           "kind": "class"
@@ -226,7 +138,7 @@
           "start": "2026-12-16T07:15:00-06:00",
           "end": "2026-12-16T08:15:00-06:00",
           "instructor": "Ari Stiles",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127777371",
           "kind": "class"
@@ -259,7 +171,7 @@
           "start": "2026-12-16T12:00:00-06:00",
           "end": "2026-12-16T13:00:00-06:00",
           "instructor": "Rey Cardenas",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127793773",
           "kind": "class"
@@ -281,7 +193,7 @@
           "start": "2026-12-16T16:30:00-06:00",
           "end": "2026-12-16T17:30:00-06:00",
           "instructor": "G'Nell Price",
-          "spotsLeft": 37,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127808260",
           "kind": "class"
@@ -303,7 +215,7 @@
           "start": "2026-12-16T19:30:00-06:00",
           "end": "2026-12-16T20:30:00-06:00",
           "instructor": "Tyler Griffith",
-          "spotsLeft": 39,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127817292",
           "kind": "class"
@@ -313,8 +225,8 @@
           "name": "Vinyasa",
           "start": "2026-12-17T07:15:00-06:00",
           "end": "2026-12-17T08:15:00-06:00",
-          "instructor": "Susan Quesal",
-          "spotsLeft": 38,
+          "instructor": "Tyler Griffith",
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127838751",
           "kind": "class"
@@ -325,7 +237,7 @@
           "start": "2026-12-17T09:00:00-06:00",
           "end": "2026-12-17T10:15:00-06:00",
           "instructor": "Afton Carraway",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127842272",
           "kind": "class"
@@ -353,23 +265,12 @@
           "kind": "class"
         },
         {
-          "id": "austin/practice-yoga-austin/145774128",
-          "name": "Vinyasa",
-          "start": "2026-12-17T13:15:00-06:00",
-          "end": "2026-12-17T14:15:00-06:00",
-          "instructor": "Sarah Speck",
-          "spotsLeft": 38,
-          "capacity": 38,
-          "bookingURL": "https://momence.com/s/145774128",
-          "kind": "class"
-        },
-        {
           "id": "austin/practice-yoga-austin/127879373",
           "name": "ALIGN",
           "start": "2026-12-17T16:30:00-06:00",
           "end": "2026-12-17T17:30:00-06:00",
           "instructor": "Kate Ruano",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127879373",
           "kind": "class"
@@ -380,7 +281,7 @@
           "start": "2026-12-17T18:00:00-06:00",
           "end": "2026-12-17T19:15:00-06:00",
           "instructor": "Kate Ruano",
-          "spotsLeft": 38,
+          "spotsLeft": 39,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127884058",
           "kind": "class"
@@ -402,7 +303,7 @@
           "start": "2026-12-18T07:15:00-06:00",
           "end": "2026-12-18T08:15:00-06:00",
           "instructor": "Tyler Griffith",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127906021",
           "kind": "class"
@@ -413,7 +314,7 @@
           "start": "2026-12-18T09:00:00-06:00",
           "end": "2026-12-18T10:00:00-06:00",
           "instructor": "Afton Carraway",
-          "spotsLeft": 37,
+          "spotsLeft": 36,
           "capacity": 38,
           "bookingURL": "https://momence.com/s/146198599",
           "kind": "class"
@@ -438,17 +339,6 @@
           "spotsLeft": 39,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127915298",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/127917336",
-          "name": "Slow Vinyasa",
-          "start": "2026-12-18T13:15:00-06:00",
-          "end": "2026-12-18T14:15:00-06:00",
-          "instructor": "Hannah Charles",
-          "spotsLeft": 39,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/127917336",
           "kind": "class"
         },
         {
@@ -556,7 +446,7 @@
           "start": "2026-12-20T09:00:00-06:00",
           "end": "2026-12-20T10:00:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 37,
+          "spotsLeft": 35,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127966506",
           "kind": "class"
@@ -585,13 +475,101 @@
         },
         {
           "id": "austin/practice-yoga-austin/128700952",
-          "name": "Second Sunday Soundbath",
+          "name": "Sunday Soundbath",
           "start": "2026-12-20T14:00:00-06:00",
           "end": "2026-12-20T15:00:00-06:00",
           "instructor": "Sam Pullen",
-          "spotsLeft": 36,
+          "spotsLeft": 35,
           "capacity": 37,
           "bookingURL": "https://momence.com/s/128700952",
+          "kind": "class"
+        },
+        {
+          "id": "austin/practice-yoga-austin/127990035",
+          "name": "Vinyasa",
+          "start": "2026-12-20T18:00:00-06:00",
+          "end": "2026-12-20T19:00:00-06:00",
+          "instructor": "Gil Perez",
+          "spotsLeft": 39,
+          "capacity": 39,
+          "bookingURL": "https://momence.com/s/127990035",
+          "kind": "class"
+        },
+        {
+          "id": "austin/practice-yoga-austin/127992193",
+          "name": "Yin",
+          "start": "2026-12-20T19:30:00-06:00",
+          "end": "2026-12-20T20:30:00-06:00",
+          "instructor": "Jess Zarowitz",
+          "spotsLeft": 38,
+          "capacity": 39,
+          "bookingURL": "https://momence.com/s/127992193",
+          "kind": "class"
+        },
+        {
+          "id": "austin/practice-yoga-austin/128008281",
+          "name": "Vinyasa",
+          "start": "2026-12-21T07:15:00-06:00",
+          "end": "2026-12-21T08:15:00-06:00",
+          "instructor": "Hannah Finnegan",
+          "spotsLeft": 39,
+          "capacity": 39,
+          "bookingURL": "https://momence.com/s/128008281",
+          "kind": "class"
+        },
+        {
+          "id": "austin/practice-yoga-austin/128015083",
+          "name": "Vinyasa",
+          "start": "2026-12-21T09:00:00-06:00",
+          "end": "2026-12-21T10:00:00-06:00",
+          "instructor": "Afton Carraway",
+          "spotsLeft": 38,
+          "capacity": 39,
+          "bookingURL": "https://momence.com/s/128015083",
+          "kind": "class"
+        },
+        {
+          "id": "austin/practice-yoga-austin/128017887",
+          "name": "ALIGN",
+          "start": "2026-12-21T10:30:00-06:00",
+          "end": "2026-12-21T11:30:00-06:00",
+          "instructor": "Afton Carraway",
+          "spotsLeft": 39,
+          "capacity": 39,
+          "bookingURL": "https://momence.com/s/128017887",
+          "kind": "class"
+        },
+        {
+          "id": "austin/practice-yoga-austin/128023253",
+          "name": "Vinyasa II",
+          "start": "2026-12-21T12:00:00-06:00",
+          "end": "2026-12-21T13:00:00-06:00",
+          "instructor": "Afton Carraway",
+          "spotsLeft": 38,
+          "capacity": 39,
+          "bookingURL": "https://momence.com/s/128023253",
+          "kind": "class"
+        },
+        {
+          "id": "austin/practice-yoga-austin/128027105",
+          "name": "Supine Somatics",
+          "start": "2026-12-21T13:15:00-06:00",
+          "end": "2026-12-21T14:30:00-06:00",
+          "instructor": "Sam Pullen",
+          "spotsLeft": 39,
+          "capacity": 39,
+          "bookingURL": "https://momence.com/s/128027105",
+          "kind": "class"
+        },
+        {
+          "id": "austin/practice-yoga-austin/128036913",
+          "name": "Vinyasa",
+          "start": "2026-12-21T16:30:00-06:00",
+          "end": "2026-12-21T17:30:00-06:00",
+          "instructor": "Marnie Castor",
+          "spotsLeft": 38,
+          "capacity": 39,
+          "bookingURL": "https://momence.com/s/128036913",
           "kind": "class"
         }
       ]
@@ -610,23 +588,12 @@
       "openGym": [],
       "sessions": [
         {
-          "id": "austin/ro-fitness/138714248",
-          "name": "Sunrise Cardio Rō",
-          "start": "2026-12-14T07:00:00-06:00",
-          "end": "2026-12-14T07:45:00-06:00",
-          "instructor": "Chelsea Moore",
-          "spotsLeft": 7,
-          "capacity": 10,
-          "bookingURL": "https://momence.com/s/138714248",
-          "kind": "class"
-        },
-        {
           "id": "austin/ro-fitness/138446531",
           "name": "Sunrise Cardio Rō",
           "start": "2026-12-16T07:00:00-06:00",
           "end": "2026-12-16T07:45:00-06:00",
           "instructor": "Connor Dent",
-          "spotsLeft": 5,
+          "spotsLeft": 4,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/138446531",
           "kind": "class"
@@ -637,7 +604,7 @@
           "start": "2026-12-17T07:00:00-06:00",
           "end": "2026-12-17T07:45:00-06:00",
           "instructor": "Connor Dent",
-          "spotsLeft": 7,
+          "spotsLeft": 6,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/138909579",
           "kind": "class"
@@ -670,7 +637,7 @@
           "start": "2026-12-19T09:15:00-06:00",
           "end": "2026-12-19T10:00:00-06:00",
           "instructor": "Laura Griffith",
-          "spotsLeft": 1,
+          "spotsLeft": 0,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/139018991",
           "kind": "class"
@@ -681,7 +648,7 @@
           "start": "2026-12-20T08:15:00-06:00",
           "end": "2026-12-20T09:00:00-06:00",
           "instructor": "Alexa Ball",
-          "spotsLeft": 10,
+          "spotsLeft": 8,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/138714087",
           "kind": "class"
@@ -692,9 +659,20 @@
           "start": "2026-12-20T09:15:00-06:00",
           "end": "2026-12-20T10:00:00-06:00",
           "instructor": "Alexa Ball",
-          "spotsLeft": 5,
+          "spotsLeft": 2,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/138714193",
+          "kind": "class"
+        },
+        {
+          "id": "austin/ro-fitness/138714249",
+          "name": "Sunrise Cardio Rō",
+          "start": "2026-12-21T07:00:00-06:00",
+          "end": "2026-12-21T07:45:00-06:00",
+          "instructor": "Chelsea Moore",
+          "spotsLeft": 10,
+          "capacity": 10,
+          "bookingURL": "https://momence.com/s/138714249",
           "kind": "class"
         }
       ]
