@@ -7,7 +7,7 @@
     "lon": -73.9866
   },
   "radiusKm": 30.0,
-  "generatedAt": "2026-12-19T19:48:08+00:00",
+  "generatedAt": "2026-12-19T22:58:55+00:00",
   "venues": [
     {
       "id": "nyc/physique-57-soho",
@@ -384,7 +384,7 @@
           "start": "2026-12-20T13:00:00-05:00",
           "end": "2026-12-20T13:50:00-05:00",
           "instructor": "Alexis Mosier",
-          "spotsLeft": 10,
+          "spotsLeft": 11,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/141191874",
           "kind": "class"
@@ -483,7 +483,7 @@
           "start": "2026-12-22T06:30:00-05:00",
           "end": "2026-12-22T07:20:00-05:00",
           "instructor": "Colleen O'Connor",
-          "spotsLeft": 14,
+          "spotsLeft": 13,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128062242",
           "kind": "class"
@@ -626,7 +626,7 @@
           "start": "2026-12-24T08:30:00-05:00",
           "end": "2026-12-24T09:20:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 14,
+          "spotsLeft": 13,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128143712",
           "kind": "class"
@@ -718,7 +718,7 @@
           "start": "2026-12-20T10:00:00-05:00",
           "end": "2026-12-20T11:00:00-05:00",
           "instructor": "Leslie Sisomboune",
-          "spotsLeft": 21,
+          "spotsLeft": 20,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141134024",
           "kind": "class"
@@ -975,7 +975,7 @@
           "start": "2026-12-19T08:30:00-05:00",
           "end": "2026-12-19T09:30:00-05:00",
           "instructor": "Rina Deshpande",
-          "spotsLeft": 14,
+          "spotsLeft": 15,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/129137569",
           "kind": "class"
@@ -1074,7 +1074,7 @@
           "start": "2026-12-21T18:15:00-05:00",
           "end": "2026-12-21T19:15:00-05:00",
           "instructor": "Elissa Lewis",
-          "spotsLeft": 22,
+          "spotsLeft": 21,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/146078565",
           "kind": "class"
@@ -1118,7 +1118,7 @@
           "start": "2026-12-22T12:30:00-05:00",
           "end": "2026-12-22T13:45:00-05:00",
           "instructor": "Wendy Newton",
-          "spotsLeft": 24,
+          "spotsLeft": 23,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/128074065",
           "kind": "class"
@@ -1195,7 +1195,7 @@
           "start": "2026-12-23T18:15:00-05:00",
           "end": "2026-12-23T19:15:00-05:00",
           "instructor": "Elena Skovorodko",
-          "spotsLeft": 23,
+          "spotsLeft": 22,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/128129383",
           "kind": "class"
@@ -1250,7 +1250,7 @@
           "start": "2026-12-24T12:30:00-05:00",
           "end": "2026-12-24T13:30:00-05:00",
           "instructor": "Peter Ferko",
-          "spotsLeft": 24,
+          "spotsLeft": 23,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/128149403",
           "kind": "class"
@@ -1309,7 +1309,7 @@
           "start": "2026-12-20T10:00:00-05:00",
           "end": "2026-12-20T10:45:00-05:00",
           "instructor": "Jenavieve Adams",
-          "spotsLeft": 4,
+          "spotsLeft": 3,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/133680607",
           "kind": "class"
@@ -1599,7 +1599,7 @@
           "start": "2026-12-20T08:30:00-05:00",
           "end": "2026-12-20T09:30:00-05:00",
           "instructor": "Jen SanMiguel",
-          "spotsLeft": 0,
+          "spotsLeft": 2,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/130813889",
           "kind": "class"
@@ -1709,7 +1709,7 @@
           "start": "2026-12-22T10:00:00-05:00",
           "end": "2026-12-22T11:00:00-05:00",
           "instructor": "Kay Grigar",
-          "spotsLeft": 1,
+          "spotsLeft": 2,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/131012164",
           "kind": "class"
