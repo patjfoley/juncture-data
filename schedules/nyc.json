@@ -7,7 +7,7 @@
     "lon": -73.9866
   },
   "radiusKm": 30.0,
-  "generatedAt": "2026-12-19T05:01:20+00:00",
+  "generatedAt": "2026-12-19T14:05:35+00:00",
   "venues": [
     {
       "id": "nyc/physique-57-soho",
@@ -28,7 +28,7 @@
           "start": "2026-12-19T09:00:00-05:00",
           "end": "2026-12-19T10:00:00-05:00",
           "instructor": "Kerrie Melissaratos",
-          "spotsLeft": 19,
+          "spotsLeft": 13,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/146372695",
           "kind": "class"
@@ -39,7 +39,7 @@
           "start": "2026-12-19T10:15:00-05:00",
           "end": "2026-12-19T11:15:00-05:00",
           "instructor": "Kerrie Melissaratos",
-          "spotsLeft": 11,
+          "spotsLeft": 13,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/146375494",
           "kind": "class"
@@ -50,7 +50,7 @@
           "start": "2026-12-19T12:00:00-05:00",
           "end": "2026-12-19T13:00:00-05:00",
           "instructor": "Kerrie Melissaratos",
-          "spotsLeft": 17,
+          "spotsLeft": 16,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/146378972",
           "kind": "class"
@@ -307,7 +307,7 @@
           "start": "2026-12-19T09:00:00-05:00",
           "end": "2026-12-19T09:50:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 3,
+          "spotsLeft": 1,
           "capacity": 13,
           "bookingURL": "https://momence.com/s/127941722",
           "kind": "class"
@@ -318,7 +318,7 @@
           "start": "2026-12-19T10:00:00-05:00",
           "end": "2026-12-19T10:50:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 9,
+          "spotsLeft": 8,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/127944401",
           "kind": "class"
@@ -329,7 +329,7 @@
           "start": "2026-12-19T11:00:00-05:00",
           "end": "2026-12-19T11:50:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 13,
+          "spotsLeft": 11,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/127945997",
           "kind": "class"
@@ -351,7 +351,7 @@
           "start": "2026-12-19T13:00:00-05:00",
           "end": "2026-12-19T13:50:00-05:00",
           "instructor": "Gillian Tahajian",
-          "spotsLeft": 9,
+          "spotsLeft": 8,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/127949536",
           "kind": "class"
@@ -685,7 +685,7 @@
           "start": "2026-12-19T08:30:00-05:00",
           "end": "2026-12-19T09:30:00-05:00",
           "instructor": "Anna Hull",
-          "spotsLeft": 20,
+          "spotsLeft": 15,
           "capacity": 20,
           "bookingURL": "https://momence.com/s/141105004",
           "kind": "class"
@@ -696,7 +696,7 @@
           "start": "2026-12-19T10:00:00-05:00",
           "end": "2026-12-19T11:00:00-05:00",
           "instructor": "JuAn Song",
-          "spotsLeft": 11,
+          "spotsLeft": 7,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141107501",
           "kind": "class"
@@ -707,7 +707,7 @@
           "start": "2026-12-19T11:30:00-05:00",
           "end": "2026-12-19T12:30:00-05:00",
           "instructor": "Carrie Rich",
-          "spotsLeft": 19,
+          "spotsLeft": 17,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141110461",
           "kind": "class"
@@ -975,7 +975,7 @@
           "start": "2026-12-19T08:30:00-05:00",
           "end": "2026-12-19T09:30:00-05:00",
           "instructor": "Rina Deshpande",
-          "spotsLeft": 20,
+          "spotsLeft": 15,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/129137569",
           "kind": "class"
@@ -986,7 +986,7 @@
           "start": "2026-12-19T09:45:00-05:00",
           "end": "2026-12-19T10:45:00-05:00",
           "instructor": "Peter Ferko",
-          "spotsLeft": 22,
+          "spotsLeft": 20,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/127943726",
           "kind": "class"
@@ -1309,7 +1309,7 @@
           "start": "2026-12-20T10:00:00-05:00",
           "end": "2026-12-20T10:45:00-05:00",
           "instructor": "Jenavieve Adams",
-          "spotsLeft": 5,
+          "spotsLeft": 4,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/133680607",
           "kind": "class"
@@ -1320,7 +1320,7 @@
           "start": "2026-12-20T11:00:00-05:00",
           "end": "2026-12-20T11:45:00-05:00",
           "instructor": "Jenavieve Adams",
-          "spotsLeft": 3,
+          "spotsLeft": 2,
           "capacity": 8,
           "bookingURL": "https://momence.com/s/133680676",
           "kind": "class"
@@ -1544,7 +1544,7 @@
           "start": "2026-12-19T08:00:00-05:00",
           "end": "2026-12-19T09:15:00-05:00",
           "instructor": "Annamaria Santamaria",
-          "spotsLeft": 0,
+          "spotsLeft": 3,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/130955756",
           "kind": "class"
@@ -1555,7 +1555,7 @@
           "start": "2026-12-19T10:00:00-05:00",
           "end": "2026-12-19T11:00:00-05:00",
           "instructor": "Jo C",
-          "spotsLeft": 1,
+          "spotsLeft": 3,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/131013551",
           "kind": "class"
@@ -1577,7 +1577,7 @@
           "start": "2026-12-19T11:15:00-05:00",
           "end": "2026-12-19T12:15:00-05:00",
           "instructor": "Jennifer Alarcon",
-          "spotsLeft": 7,
+          "spotsLeft": 6,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/130955901",
           "kind": "class"
@@ -1588,7 +1588,7 @@
           "start": "2026-12-19T12:30:00-05:00",
           "end": "2026-12-19T13:30:00-05:00",
           "instructor": "Jo C",
-          "spotsLeft": 9,
+          "spotsLeft": 10,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/130955964",
           "kind": "class"
@@ -1599,7 +1599,7 @@
           "start": "2026-12-20T08:30:00-05:00",
           "end": "2026-12-20T09:30:00-05:00",
           "instructor": "Jen SanMiguel",
-          "spotsLeft": 1,
+          "spotsLeft": 0,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/130813889",
           "kind": "class"
@@ -1676,7 +1676,7 @@
           "start": "2026-12-21T19:00:00-05:00",
           "end": "2026-12-21T20:00:00-05:00",
           "instructor": "Molly McGaughran",
-          "spotsLeft": 5,
+          "spotsLeft": 4,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/130949014",
           "kind": "class"
@@ -1720,7 +1720,7 @@
           "start": "2026-12-22T17:30:00-05:00",
           "end": "2026-12-22T18:30:00-05:00",
           "instructor": "Sandhya Kaurwar",
-          "spotsLeft": 6,
+          "spotsLeft": 5,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/130951030",
           "kind": "class"
