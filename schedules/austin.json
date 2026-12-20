@@ -7,7 +7,7 @@
     "lon": -97.7431
   },
   "radiusKm": 40.0,
-  "generatedAt": "2026-12-20T19:59:52+00:00",
+  "generatedAt": "2026-12-20T23:28:32+00:00",
   "venues": [
     {
       "id": "austin/practice-yoga-austin",
@@ -72,7 +72,7 @@
           "start": "2026-12-20T14:00:00-06:00",
           "end": "2026-12-20T15:00:00-06:00",
           "instructor": "Sam Pullen",
-          "spotsLeft": 25,
+          "spotsLeft": 23,
           "capacity": 37,
           "bookingURL": "https://momence.com/s/128700952",
           "kind": "class"
@@ -83,7 +83,7 @@
           "start": "2026-12-20T18:00:00-06:00",
           "end": "2026-12-20T19:00:00-06:00",
           "instructor": "Taylor Charbonneau",
-          "spotsLeft": 37,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127990035",
           "kind": "class"
@@ -94,7 +94,7 @@
           "start": "2026-12-20T19:30:00-06:00",
           "end": "2026-12-20T20:30:00-06:00",
           "instructor": "Jess Zarowitz",
-          "spotsLeft": 37,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/127992193",
           "kind": "class"
@@ -116,7 +116,7 @@
           "start": "2026-12-21T09:00:00-06:00",
           "end": "2026-12-21T10:00:00-06:00",
           "instructor": "Afton Carraway",
-          "spotsLeft": 37,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128015083",
           "kind": "class"
@@ -204,7 +204,7 @@
           "start": "2026-12-22T09:00:00-06:00",
           "end": "2026-12-22T10:00:00-06:00",
           "instructor": "Ari Stiles",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128069209",
           "kind": "class"
@@ -215,7 +215,7 @@
           "start": "2026-12-22T10:30:00-06:00",
           "end": "2026-12-22T11:30:00-06:00",
           "instructor": "Siara Morrow",
-          "spotsLeft": 38,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128071410",
           "kind": "class"
@@ -281,7 +281,7 @@
           "start": "2026-12-23T07:15:00-06:00",
           "end": "2026-12-23T08:15:00-06:00",
           "instructor": "Ari Stiles",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128111450",
           "kind": "class"
@@ -314,7 +314,7 @@
           "start": "2026-12-23T12:00:00-06:00",
           "end": "2026-12-23T13:00:00-06:00",
           "instructor": "Rey Cardenas",
-          "spotsLeft": 37,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128119450",
           "kind": "class"
@@ -325,7 +325,7 @@
           "start": "2026-12-23T13:15:00-06:00",
           "end": "2026-12-23T14:15:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128122030",
           "kind": "class"
@@ -424,7 +424,7 @@
           "start": "2026-12-25T13:15:00-06:00",
           "end": "2026-12-25T14:15:00-06:00",
           "instructor": "Vanush Von Love",
-          "spotsLeft": 38,
+          "spotsLeft": 36,
           "capacity": 40,
           "bookingURL": "https://momence.com/s/135328160",
           "kind": "class"
@@ -457,7 +457,7 @@
           "start": "2026-12-26T10:30:00-06:00",
           "end": "2026-12-26T11:30:00-06:00",
           "instructor": "Marnie Castor",
-          "spotsLeft": 50,
+          "spotsLeft": 49,
           "capacity": 52,
           "bookingURL": "https://momence.com/s/128220634",
           "kind": "class"
@@ -527,7 +527,7 @@
           "start": "2026-12-21T07:00:00-06:00",
           "end": "2026-12-21T07:45:00-06:00",
           "instructor": "Chelsea Moore",
-          "spotsLeft": 1,
+          "spotsLeft": 2,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/138714249",
           "kind": "class"
