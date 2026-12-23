@@ -7,7 +7,7 @@
     "lon": -97.7431
   },
   "radiusKm": 40.0,
-  "generatedAt": "2026-12-23T00:26:22+00:00",
+  "generatedAt": "2026-12-23T11:25:29+00:00",
   "venues": [
     {
       "id": "austin/practice-yoga-austin",
@@ -39,7 +39,7 @@
           "start": "2026-12-22T19:30:00-06:00",
           "end": "2026-12-22T20:30:00-06:00",
           "instructor": "Jess Zarowitz",
-          "spotsLeft": 35,
+          "spotsLeft": 28,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128094699",
           "kind": "class"
@@ -50,7 +50,7 @@
           "start": "2026-12-23T07:15:00-06:00",
           "end": "2026-12-23T08:15:00-06:00",
           "instructor": "Ari Stiles",
-          "spotsLeft": 35,
+          "spotsLeft": 34,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128111450",
           "kind": "class"
@@ -61,7 +61,7 @@
           "start": "2026-12-23T09:00:00-06:00",
           "end": "2026-12-23T10:00:00-06:00",
           "instructor": "Sam Pullen",
-          "spotsLeft": 36,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128114190",
           "kind": "class"
@@ -72,7 +72,7 @@
           "start": "2026-12-23T10:30:00-06:00",
           "end": "2026-12-23T11:30:00-06:00",
           "instructor": "Maggie Anbalagan",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128116536",
           "kind": "class"
@@ -83,7 +83,7 @@
           "start": "2026-12-23T12:00:00-06:00",
           "end": "2026-12-23T13:00:00-06:00",
           "instructor": "Rey Cardenas",
-          "spotsLeft": 34,
+          "spotsLeft": 35,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128119450",
           "kind": "class"
@@ -94,20 +94,9 @@
           "start": "2026-12-23T13:15:00-06:00",
           "end": "2026-12-23T14:15:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 36,
+          "spotsLeft": 32,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128122030",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/128127713",
-          "name": "Align + Flow",
-          "start": "2026-12-23T16:30:00-06:00",
-          "end": "2026-12-23T17:30:00-06:00",
-          "instructor": "Geannie Laura",
-          "spotsLeft": 39,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/128127713",
           "kind": "class"
         },
         {
@@ -116,7 +105,7 @@
           "start": "2026-12-23T18:00:00-06:00",
           "end": "2026-12-23T19:15:00-06:00",
           "instructor": "G'Nell Price",
-          "spotsLeft": 37,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128130809",
           "kind": "class"
@@ -149,7 +138,7 @@
           "start": "2026-12-24T09:00:00-06:00",
           "end": "2026-12-24T10:15:00-06:00",
           "instructor": "Afton Carraway",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128145614",
           "kind": "class"
@@ -163,28 +152,6 @@
           "spotsLeft": 35,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128147636",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/128150164",
-          "name": "Vinyasa",
-          "start": "2026-12-24T12:00:00-06:00",
-          "end": "2026-12-24T13:00:00-06:00",
-          "instructor": "Geannie Laura",
-          "spotsLeft": 39,
-          "capacity": 39,
-          "bookingURL": "https://momence.com/s/128150164",
-          "kind": "class"
-        },
-        {
-          "id": "austin/practice-yoga-austin/145774121",
-          "name": "Vinyasa",
-          "start": "2026-12-24T13:15:00-06:00",
-          "end": "2026-12-24T14:15:00-06:00",
-          "instructor": "Gabrielle Blades",
-          "spotsLeft": 37,
-          "capacity": 38,
-          "bookingURL": "https://momence.com/s/145774121",
           "kind": "class"
         },
         {
@@ -494,8 +461,8 @@
           "start": "2026-12-23T07:00:00-06:00",
           "end": "2026-12-23T07:45:00-06:00",
           "instructor": "Chelsea Moore",
-          "spotsLeft": 0,
-          "capacity": 10,
+          "spotsLeft": 1,
+          "capacity": 12,
           "bookingURL": "https://momence.com/s/138446532",
           "kind": "class"
         },
