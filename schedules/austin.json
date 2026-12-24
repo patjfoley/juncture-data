@@ -7,7 +7,7 @@
     "lon": -97.7431
   },
   "radiusKm": 40.0,
-  "generatedAt": "2026-12-24T06:04:00+00:00",
+  "generatedAt": "2026-12-24T15:39:46+00:00",
   "venues": [
     {
       "id": "austin/practice-yoga-austin",
@@ -61,7 +61,7 @@
           "start": "2026-12-24T09:00:00-06:00",
           "end": "2026-12-24T10:15:00-06:00",
           "instructor": "Afton Carraway",
-          "spotsLeft": 29,
+          "spotsLeft": 20,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128145614",
           "kind": "class"

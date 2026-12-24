@@ -7,7 +7,7 @@
     "lon": -73.9866
   },
   "radiusKm": 30.0,
-  "generatedAt": "2026-12-24T06:04:06+00:00",
+  "generatedAt": "2026-12-24T15:39:51+00:00",
   "venues": [
     {
       "id": "nyc/physique-57-soho",
@@ -28,7 +28,7 @@
           "start": "2026-12-24T08:15:00-05:00",
           "end": "2026-12-24T09:15:00-05:00",
           "instructor": "Emma Smith",
-          "spotsLeft": 26,
+          "spotsLeft": 23,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147496662",
           "kind": "class"
@@ -39,7 +39,7 @@
           "start": "2026-12-24T09:30:00-05:00",
           "end": "2026-12-24T10:30:00-05:00",
           "instructor": "Emma Smith",
-          "spotsLeft": 22,
+          "spotsLeft": 21,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/146682374",
           "kind": "class"
@@ -50,7 +50,7 @@
           "start": "2026-12-24T10:45:00-05:00",
           "end": "2026-12-24T11:45:00-05:00",
           "instructor": "Emma Smith",
-          "spotsLeft": 25,
+          "spotsLeft": 23,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/146686482",
           "kind": "class"
@@ -105,7 +105,7 @@
           "start": "2026-12-27T10:00:00-05:00",
           "end": "2026-12-27T11:00:00-05:00",
           "instructor": "Emma Smith",
-          "spotsLeft": 23,
+          "spotsLeft": 24,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/146875220",
           "kind": "class"
@@ -127,7 +127,7 @@
           "start": "2026-12-28T08:15:00-05:00",
           "end": "2026-12-28T09:15:00-05:00",
           "instructor": "Janissa Rose",
-          "spotsLeft": 25,
+          "spotsLeft": 24,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/146913369",
           "kind": "class"
@@ -237,7 +237,7 @@
           "start": "2026-12-30T08:15:00-05:00",
           "end": "2026-12-30T09:15:00-05:00",
           "instructor": "Megan Dillon",
-          "spotsLeft": 22,
+          "spotsLeft": 21,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147048419",
           "kind": "class"
@@ -270,7 +270,7 @@
           "start": "2026-12-30T17:15:00-05:00",
           "end": "2026-12-30T18:15:00-05:00",
           "instructor": "Grace Crugnale",
-          "spotsLeft": 26,
+          "spotsLeft": 27,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147077652",
           "kind": "class"
@@ -307,7 +307,7 @@
           "start": "2026-12-24T09:30:00-05:00",
           "end": "2026-12-24T10:20:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 9,
+          "spotsLeft": 7,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128145240",
           "kind": "class"
@@ -329,7 +329,7 @@
           "start": "2026-12-25T14:00:00-05:00",
           "end": "2026-12-25T14:50:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 8,
+          "spotsLeft": 6,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/147310379",
           "kind": "class"
@@ -718,7 +718,7 @@
           "start": "2026-12-24T09:30:00-05:00",
           "end": "2026-12-24T10:30:00-05:00",
           "instructor": "Shieri Yamafuji",
-          "spotsLeft": 16,
+          "spotsLeft": 18,
           "capacity": 20,
           "bookingURL": "https://momence.com/s/141453617",
           "kind": "class"
@@ -729,7 +729,7 @@
           "start": "2026-12-24T12:00:00-05:00",
           "end": "2026-12-24T13:00:00-05:00",
           "instructor": "Shieri Yamafuji",
-          "spotsLeft": 14,
+          "spotsLeft": 12,
           "capacity": 20,
           "bookingURL": "https://momence.com/s/141459416",
           "kind": "class"
@@ -751,7 +751,7 @@
           "start": "2026-12-26T11:30:00-05:00",
           "end": "2026-12-26T12:30:00-05:00",
           "instructor": "Jolene Festa",
-          "spotsLeft": 23,
+          "spotsLeft": 22,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141574754",
           "kind": "class"
@@ -762,7 +762,7 @@
           "start": "2026-12-27T10:00:00-05:00",
           "end": "2026-12-27T11:00:00-05:00",
           "instructor": "Leslie Sisomboune",
-          "spotsLeft": 24,
+          "spotsLeft": 23,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141595097",
           "kind": "class"
@@ -805,7 +805,7 @@
           "name": "Vinyasa Flow",
           "start": "2026-12-28T12:00:00-05:00",
           "end": "2026-12-28T13:00:00-05:00",
-          "instructor": "David Godbey",
+          "instructor": "Marta Von Kraus",
           "spotsLeft": 24,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141643795",
@@ -883,7 +883,7 @@
           "start": "2026-12-29T17:00:00-05:00",
           "end": "2026-12-29T18:00:00-05:00",
           "instructor": "Emma Freeman",
-          "spotsLeft": 25,
+          "spotsLeft": 24,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141725033",
           "kind": "class"
@@ -1298,7 +1298,7 @@
           "start": "2026-12-26T09:00:00-05:00",
           "end": "2026-12-26T09:45:00-05:00",
           "instructor": "Jinju Hong",
-          "spotsLeft": 10,
+          "spotsLeft": 9,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/127344016",
           "kind": "class"
