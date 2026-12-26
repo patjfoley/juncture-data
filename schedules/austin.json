@@ -7,7 +7,7 @@
     "lon": -97.7431
   },
   "radiusKm": 40.0,
-  "generatedAt": "2026-12-26T20:05:55+00:00",
+  "generatedAt": "2026-12-26T23:38:17+00:00",
   "venues": [
     {
       "id": "austin/practice-yoga-austin",
@@ -83,7 +83,7 @@
           "start": "2026-12-27T07:45:00-06:00",
           "end": "2026-12-27T08:45:00-06:00",
           "instructor": "Siara Morrow",
-          "spotsLeft": 38,
+          "spotsLeft": 37,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128241675",
           "kind": "class"
@@ -94,7 +94,7 @@
           "start": "2026-12-27T09:00:00-06:00",
           "end": "2026-12-27T10:00:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 33,
+          "spotsLeft": 28,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128243627",
           "kind": "class"
@@ -105,7 +105,7 @@
           "start": "2026-12-27T10:30:00-06:00",
           "end": "2026-12-27T11:30:00-06:00",
           "instructor": "Laura DeBolt",
-          "spotsLeft": 43,
+          "spotsLeft": 41,
           "capacity": 45,
           "bookingURL": "https://momence.com/s/128246701",
           "kind": "class"
