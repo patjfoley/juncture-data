@@ -7,7 +7,7 @@
     "lon": -97.7431
   },
   "radiusKm": 40.0,
-  "generatedAt": "2026-12-26T05:44:53+00:00",
+  "generatedAt": "2026-12-26T14:52:38+00:00",
   "venues": [
     {
       "id": "austin/practice-yoga-austin",
@@ -28,7 +28,7 @@
           "start": "2026-12-26T07:45:00-06:00",
           "end": "2026-12-26T08:45:00-06:00",
           "instructor": "Ari Stiles",
-          "spotsLeft": 37,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128215173",
           "kind": "class"
@@ -39,7 +39,7 @@
           "start": "2026-12-26T09:00:00-06:00",
           "end": "2026-12-26T10:00:00-06:00",
           "instructor": "Rey Cardenas",
-          "spotsLeft": 33,
+          "spotsLeft": 28,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128217622",
           "kind": "class"
@@ -83,7 +83,7 @@
           "start": "2026-12-27T07:45:00-06:00",
           "end": "2026-12-27T08:45:00-06:00",
           "instructor": "Siara Morrow",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128241675",
           "kind": "class"
@@ -105,7 +105,7 @@
           "start": "2026-12-27T10:30:00-06:00",
           "end": "2026-12-27T11:30:00-06:00",
           "instructor": "Laura DeBolt",
-          "spotsLeft": 45,
+          "spotsLeft": 44,
           "capacity": 45,
           "bookingURL": "https://momence.com/s/128246701",
           "kind": "class"
@@ -127,7 +127,7 @@
           "start": "2026-12-27T18:00:00-06:00",
           "end": "2026-12-27T19:00:00-06:00",
           "instructor": "Gil Perez",
-          "spotsLeft": 39,
+          "spotsLeft": 38,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128262647",
           "kind": "class"
@@ -626,7 +626,7 @@
           "start": "2026-12-30T07:00:00-06:00",
           "end": "2026-12-30T07:45:00-06:00",
           "instructor": "Connor Dent",
-          "spotsLeft": 8,
+          "spotsLeft": 7,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/138446533",
           "kind": "class"
