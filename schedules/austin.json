@@ -7,7 +7,7 @@
     "lon": -97.7431
   },
   "radiusKm": 40.0,
-  "generatedAt": "2026-12-29T02:55:54+00:00",
+  "generatedAt": "2026-12-29T12:25:28+00:00",
   "venues": [
     {
       "id": "austin/practice-yoga-austin",
@@ -83,7 +83,7 @@
           "start": "2026-12-29T12:00:00-06:00",
           "end": "2026-12-29T13:00:00-06:00",
           "instructor": "Kate Ruano",
-          "spotsLeft": 37,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128395087",
           "kind": "class"
@@ -127,7 +127,7 @@
           "start": "2026-12-29T19:30:00-06:00",
           "end": "2026-12-29T20:30:00-06:00",
           "instructor": "Jess Zarowitz",
-          "spotsLeft": 37,
+          "spotsLeft": 36,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128429868",
           "kind": "class"
@@ -248,7 +248,7 @@
           "start": "2026-12-31T10:30:00-06:00",
           "end": "2026-12-31T11:30:00-06:00",
           "instructor": "Siara Morrow",
-          "spotsLeft": 35,
+          "spotsLeft": 34,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128545379",
           "kind": "class"
@@ -336,7 +336,7 @@
           "start": "2027-01-01T10:30:00-06:00",
           "end": "2027-01-01T11:30:00-06:00",
           "instructor": "Jenn Wooten",
-          "spotsLeft": 35,
+          "spotsLeft": 34,
           "capacity": 39,
           "bookingURL": "https://momence.com/s/128617787",
           "kind": "class"
@@ -369,7 +369,7 @@
           "start": "2027-01-01T16:30:00-06:00",
           "end": "2027-01-01T17:30:00-06:00",
           "instructor": "Vanush Von Love",
-          "spotsLeft": 39,
+          "spotsLeft": 37,
           "capacity": 40,
           "bookingURL": "https://momence.com/s/135328152",
           "kind": "class"
@@ -615,7 +615,7 @@
           "start": "2026-12-31T07:00:00-06:00",
           "end": "2026-12-31T07:45:00-06:00",
           "instructor": "Alexa Ball",
-          "spotsLeft": 6,
+          "spotsLeft": 7,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/138909581",
           "kind": "class"
@@ -659,7 +659,7 @@
           "start": "2027-01-03T09:15:00-06:00",
           "end": "2027-01-03T10:00:00-06:00",
           "instructor": "Margaux Bomsta",
-          "spotsLeft": 7,
+          "spotsLeft": 6,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/138714195",
           "kind": "class"
