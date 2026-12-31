@@ -7,7 +7,7 @@
     "lon": -73.9866
   },
   "radiusKm": 30.0,
-  "generatedAt": "2026-12-30T22:01:41+00:00",
+  "generatedAt": "2026-12-31T06:08:38+00:00",
   "venues": [
     {
       "id": "nyc/physique-57-soho",
@@ -23,67 +23,12 @@
       "openGym": [],
       "sessions": [
         {
-          "id": "nyc/physique-57-soho/147048419",
-          "name": "Physique Strength",
-          "start": "2026-12-30T08:15:00-05:00",
-          "end": "2026-12-30T09:15:00-05:00",
-          "instructor": "Megan Dillon",
-          "spotsLeft": 10,
-          "capacity": 25,
-          "bookingURL": "https://momence.com/s/147048419",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/physique-57-soho/147051056",
-          "name": "Physique Barre",
-          "start": "2026-12-30T09:30:00-05:00",
-          "end": "2026-12-30T10:30:00-05:00",
-          "instructor": "Megan Dillon",
-          "spotsLeft": 19,
-          "capacity": 27,
-          "bookingURL": "https://momence.com/s/147051056",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/physique-57-soho/147054657",
-          "name": "Physique Barre",
-          "start": "2026-12-30T10:45:00-05:00",
-          "end": "2026-12-30T11:45:00-05:00",
-          "instructor": "Megan Dillon",
-          "spotsLeft": 14,
-          "capacity": 27,
-          "bookingURL": "https://momence.com/s/147054657",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/physique-57-soho/147077652",
-          "name": "Physique Barre",
-          "start": "2026-12-30T17:15:00-05:00",
-          "end": "2026-12-30T18:15:00-05:00",
-          "instructor": "Grace Crugnale",
-          "spotsLeft": 23,
-          "capacity": 27,
-          "bookingURL": "https://momence.com/s/147077652",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/physique-57-soho/147081045",
-          "name": "Physique Barre",
-          "start": "2026-12-30T18:15:00-05:00",
-          "end": "2026-12-30T19:15:00-05:00",
-          "instructor": "Grace Crugnale",
-          "spotsLeft": 27,
-          "capacity": 27,
-          "bookingURL": "https://momence.com/s/147081045",
-          "kind": "class"
-        },
-        {
           "id": "nyc/physique-57-soho/147846822",
           "name": "Physique Barre",
           "start": "2026-12-31T08:15:00-05:00",
           "end": "2026-12-31T09:15:00-05:00",
           "instructor": "Jarred Bosch",
-          "spotsLeft": 23,
+          "spotsLeft": 24,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147846822",
           "kind": "class"
@@ -94,7 +39,7 @@
           "start": "2026-12-31T09:30:00-05:00",
           "end": "2026-12-31T10:30:00-05:00",
           "instructor": "Jarred Bosch",
-          "spotsLeft": 18,
+          "spotsLeft": 14,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147132965",
           "kind": "class"
@@ -105,7 +50,7 @@
           "start": "2026-12-31T10:45:00-05:00",
           "end": "2026-12-31T11:45:00-05:00",
           "instructor": "Jarred Bosch",
-          "spotsLeft": 20,
+          "spotsLeft": 19,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147142289",
           "kind": "class"
@@ -116,7 +61,7 @@
           "start": "2027-01-01T09:30:00-05:00",
           "end": "2027-01-01T10:30:00-05:00",
           "instructor": "Jessie Potter",
-          "spotsLeft": 19,
+          "spotsLeft": 15,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147196134",
           "kind": "class"
@@ -138,7 +83,7 @@
           "start": "2027-01-02T10:15:00-05:00",
           "end": "2027-01-02T11:15:00-05:00",
           "instructor": "Kerrie Melissaratos",
-          "spotsLeft": 18,
+          "spotsLeft": 17,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147237006",
           "kind": "class"
@@ -149,7 +94,7 @@
           "start": "2027-01-02T12:00:00-05:00",
           "end": "2027-01-02T13:00:00-05:00",
           "instructor": "Kerrie Melissaratos",
-          "spotsLeft": 18,
+          "spotsLeft": 16,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147241475",
           "kind": "class"
@@ -160,7 +105,7 @@
           "start": "2027-01-03T09:00:00-05:00",
           "end": "2027-01-03T10:00:00-05:00",
           "instructor": "Katie McConaughy",
-          "spotsLeft": 22,
+          "spotsLeft": 20,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147963268",
           "kind": "class"
@@ -171,7 +116,7 @@
           "start": "2027-01-03T10:00:00-05:00",
           "end": "2027-01-03T11:00:00-05:00",
           "instructor": "Katie McConaughy",
-          "spotsLeft": 19,
+          "spotsLeft": 18,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147265292",
           "kind": "class"
@@ -182,7 +127,7 @@
           "start": "2027-01-03T11:30:00-05:00",
           "end": "2027-01-03T12:30:00-05:00",
           "instructor": "Katie McConaughy",
-          "spotsLeft": 24,
+          "spotsLeft": 23,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147967549",
           "kind": "class"
@@ -307,6 +252,61 @@
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147393299",
           "kind": "class"
+        },
+        {
+          "id": "nyc/physique-57-soho/147426557",
+          "name": "Physique Strength",
+          "start": "2027-01-06T08:15:00-05:00",
+          "end": "2027-01-06T09:15:00-05:00",
+          "instructor": "Megan Dillon",
+          "spotsLeft": 24,
+          "capacity": 25,
+          "bookingURL": "https://momence.com/s/147426557",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/physique-57-soho/147433566",
+          "name": "Physique Barre",
+          "start": "2027-01-06T09:30:00-05:00",
+          "end": "2027-01-06T10:30:00-05:00",
+          "instructor": "Megan Dillon",
+          "spotsLeft": 27,
+          "capacity": 27,
+          "bookingURL": "https://momence.com/s/147433566",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/physique-57-soho/147435697",
+          "name": "Physique Barre",
+          "start": "2027-01-06T10:45:00-05:00",
+          "end": "2027-01-06T11:45:00-05:00",
+          "instructor": "Megan Dillon",
+          "spotsLeft": 26,
+          "capacity": 27,
+          "bookingURL": "https://momence.com/s/147435697",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/physique-57-soho/147462248",
+          "name": "Physique Barre",
+          "start": "2027-01-06T17:15:00-05:00",
+          "end": "2027-01-06T18:15:00-05:00",
+          "instructor": "Grace Crugnale",
+          "spotsLeft": 26,
+          "capacity": 27,
+          "bookingURL": "https://momence.com/s/147462248",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/physique-57-soho/147467293",
+          "name": "Physique Barre",
+          "start": "2027-01-06T18:15:00-05:00",
+          "end": "2027-01-06T19:15:00-05:00",
+          "instructor": "Grace Crugnale",
+          "spotsLeft": 27,
+          "capacity": 27,
+          "bookingURL": "https://momence.com/s/147467293",
+          "kind": "class"
         }
       ]
     },
@@ -324,111 +324,12 @@
       "openGym": [],
       "sessions": [
         {
-          "id": "nyc/core-burn-pilates-west-8th/126652273",
-          "name": "Core Burn Lower Body Sculpt",
-          "start": "2026-12-29T19:30:00-05:00",
-          "end": "2026-12-29T20:20:00-05:00",
-          "instructor": "Anne Maung",
-          "spotsLeft": 11,
-          "capacity": 14,
-          "bookingURL": "https://momence.com/s/126652273",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/core-burn-pilates-west-8th/128453418",
-          "name": "Core Burn Advanced",
-          "start": "2026-12-30T06:30:00-05:00",
-          "end": "2026-12-30T07:20:00-05:00",
-          "instructor": "Colleen O'Connor",
-          "spotsLeft": 12,
-          "capacity": 14,
-          "bookingURL": "https://momence.com/s/128453418",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/core-burn-pilates-west-8th/128455489",
-          "name": "Core Burn Intermediate",
-          "start": "2026-12-30T07:30:00-05:00",
-          "end": "2026-12-30T08:20:00-05:00",
-          "instructor": "Colleen O'Connor",
-          "spotsLeft": 12,
-          "capacity": 14,
-          "bookingURL": "https://momence.com/s/128455489",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/core-burn-pilates-west-8th/128456793",
-          "name": "Core Burn Tone & Sculpt",
-          "start": "2026-12-30T08:30:00-05:00",
-          "end": "2026-12-30T09:20:00-05:00",
-          "instructor": "Gillian Tahajian",
-          "spotsLeft": 11,
-          "capacity": 14,
-          "bookingURL": "https://momence.com/s/128456793",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/core-burn-pilates-west-8th/128458349",
-          "name": "Core Burn Tone & Sculpt",
-          "start": "2026-12-30T09:30:00-05:00",
-          "end": "2026-12-30T10:20:00-05:00",
-          "instructor": "Gillian Tahajian",
-          "spotsLeft": 1,
-          "capacity": 14,
-          "bookingURL": "https://momence.com/s/128458349",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/core-burn-pilates-west-8th/128462737",
-          "name": "Core Burn Tower",
-          "start": "2026-12-30T12:00:00-05:00",
-          "end": "2026-12-30T12:50:00-05:00",
-          "instructor": "Gillian Tahajian",
-          "spotsLeft": 7,
-          "capacity": 14,
-          "bookingURL": "https://momence.com/s/128462737",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/core-burn-pilates-west-8th/130291034",
-          "name": "Core Burn Tone & Sculpt",
-          "start": "2026-12-30T16:30:00-05:00",
-          "end": "2026-12-30T17:20:00-05:00",
-          "instructor": "Anne Maung",
-          "spotsLeft": 1,
-          "capacity": 14,
-          "bookingURL": "https://momence.com/s/130291034",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/core-burn-pilates-west-8th/128476442",
-          "name": "Core Burn Lower Body Sculpt",
-          "start": "2026-12-30T17:30:00-05:00",
-          "end": "2026-12-30T18:20:00-05:00",
-          "instructor": "Anne Maung",
-          "spotsLeft": 12,
-          "capacity": 14,
-          "bookingURL": "https://momence.com/s/128476442",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/core-burn-pilates-west-8th/128481227",
-          "name": "Core Burn Intermediate",
-          "start": "2026-12-30T18:30:00-05:00",
-          "end": "2026-12-30T19:20:00-05:00",
-          "instructor": "Anne Maung",
-          "spotsLeft": 13,
-          "capacity": 14,
-          "bookingURL": "https://momence.com/s/128481227",
-          "kind": "class"
-        },
-        {
           "id": "nyc/core-burn-pilates-west-8th/131584499",
           "name": "Core Burn Tone & Sculpt",
           "start": "2026-12-30T19:30:00-05:00",
           "end": "2026-12-30T20:20:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 12,
+          "spotsLeft": 11,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/131584499",
           "kind": "class"
@@ -461,7 +362,7 @@
           "start": "2026-12-31T09:30:00-05:00",
           "end": "2026-12-31T10:20:00-05:00",
           "instructor": "Gillian Tahajian",
-          "spotsLeft": 3,
+          "spotsLeft": 1,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128542678",
           "kind": "class"
@@ -472,7 +373,7 @@
           "start": "2026-12-31T12:00:00-05:00",
           "end": "2026-12-31T12:50:00-05:00",
           "instructor": "Gillian Tahajian",
-          "spotsLeft": 6,
+          "spotsLeft": 2,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/143518758",
           "kind": "class"
@@ -736,7 +637,7 @@
           "start": "2027-01-05T07:30:00-05:00",
           "end": "2027-01-05T08:20:00-05:00",
           "instructor": "Daniella Spillert",
-          "spotsLeft": 13,
+          "spotsLeft": 12,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128813809",
           "kind": "class"
@@ -817,6 +718,116 @@
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128843248",
           "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/126652276",
+          "name": "Core Burn Lower Body Sculpt",
+          "start": "2027-01-05T19:30:00-05:00",
+          "end": "2027-01-05T20:20:00-05:00",
+          "instructor": "Anne Maung",
+          "spotsLeft": 12,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/126652276",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/128890352",
+          "name": "Core Burn Advanced",
+          "start": "2027-01-06T06:30:00-05:00",
+          "end": "2027-01-06T07:20:00-05:00",
+          "instructor": "Colleen O'Connor",
+          "spotsLeft": 13,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/128890352",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/128891624",
+          "name": "Core Burn Intermediate",
+          "start": "2027-01-06T07:30:00-05:00",
+          "end": "2027-01-06T08:20:00-05:00",
+          "instructor": "Colleen O'Connor",
+          "spotsLeft": 11,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/128891624",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/128894099",
+          "name": "Core Burn Tone & Sculpt",
+          "start": "2027-01-06T08:30:00-05:00",
+          "end": "2027-01-06T09:20:00-05:00",
+          "instructor": "Daniella Spillert",
+          "spotsLeft": 14,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/128894099",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/128898911",
+          "name": "Core Burn Tone & Sculpt",
+          "start": "2027-01-06T09:30:00-05:00",
+          "end": "2027-01-06T10:20:00-05:00",
+          "instructor": "Daniella Spillert",
+          "spotsLeft": 14,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/128898911",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/128905264",
+          "name": "Core Burn Combo",
+          "start": "2027-01-06T10:30:00-05:00",
+          "end": "2027-01-06T11:20:00-05:00",
+          "instructor": "Gillian Tahajian",
+          "spotsLeft": 14,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/128905264",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/128913317",
+          "name": "Core Burn Tower",
+          "start": "2027-01-06T12:00:00-05:00",
+          "end": "2027-01-06T12:50:00-05:00",
+          "instructor": "Gillian Tahajian",
+          "spotsLeft": 14,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/128913317",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/130291032",
+          "name": "Core Burn Tone & Sculpt",
+          "start": "2027-01-06T16:30:00-05:00",
+          "end": "2027-01-06T17:20:00-05:00",
+          "instructor": "Anne Maung",
+          "spotsLeft": 14,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/130291032",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/128935144",
+          "name": "Core Burn Lower Body Sculpt",
+          "start": "2027-01-06T17:30:00-05:00",
+          "end": "2027-01-06T18:20:00-05:00",
+          "instructor": "Anne Maung",
+          "spotsLeft": 14,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/128935144",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/core-burn-pilates-west-8th/128945902",
+          "name": "Core Burn Intermediate",
+          "start": "2027-01-06T18:30:00-05:00",
+          "end": "2027-01-06T19:20:00-05:00",
+          "instructor": "Anne Maung",
+          "spotsLeft": 14,
+          "capacity": 14,
+          "bookingURL": "https://momence.com/s/128945902",
+          "kind": "class"
         }
       ]
     },
@@ -834,67 +845,12 @@
       "openGym": [],
       "sessions": [
         {
-          "id": "nyc/dou-yoga/141733721",
-          "name": "Yin & Restore",
-          "start": "2026-12-29T20:00:00-05:00",
-          "end": "2026-12-29T21:00:00-05:00",
-          "instructor": "Roei Hoory",
-          "spotsLeft": 22,
-          "capacity": 25,
-          "bookingURL": "https://momence.com/s/141733721",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/dou-yoga/144614439",
-          "name": "Rise & Shine",
-          "start": "2026-12-30T08:00:00-05:00",
-          "end": "2026-12-30T09:00:00-05:00",
-          "instructor": "Marta Von Kraus",
-          "spotsLeft": 15,
-          "capacity": 20,
-          "bookingURL": "https://momence.com/s/144614439",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/dou-yoga/129376667",
-          "name": "Mindful Pilates",
-          "start": "2026-12-30T12:00:00-05:00",
-          "end": "2026-12-30T13:00:00-05:00",
-          "instructor": "Kelsey Tadin",
-          "spotsLeft": 15,
-          "capacity": 20,
-          "bookingURL": "https://momence.com/s/129376667",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/dou-yoga/141789058",
-          "name": "EmPower Flow",
-          "start": "2026-12-30T17:00:00-05:00",
-          "end": "2026-12-30T18:00:00-05:00",
-          "instructor": "Lindsay McLaughin",
-          "spotsLeft": 16,
-          "capacity": 20,
-          "bookingURL": "https://momence.com/s/141789058",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/dou-yoga/141795240",
-          "name": "Mindful Vinyasa",
-          "start": "2026-12-30T18:30:00-05:00",
-          "end": "2026-12-30T19:30:00-05:00",
-          "instructor": "Alix Kozin",
-          "spotsLeft": 21,
-          "capacity": 25,
-          "bookingURL": "https://momence.com/s/141795240",
-          "kind": "class"
-        },
-        {
           "id": "nyc/dou-yoga/141800020",
           "name": "Flow & Restore",
           "start": "2026-12-30T20:00:00-05:00",
           "end": "2026-12-30T21:00:00-05:00",
           "instructor": "Alix Kozin",
-          "spotsLeft": 23,
+          "spotsLeft": 22,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141800020",
           "kind": "class"
@@ -905,7 +861,7 @@
           "start": "2026-12-31T09:30:00-05:00",
           "end": "2026-12-31T10:30:00-05:00",
           "instructor": "Marge Dunn",
-          "spotsLeft": 14,
+          "spotsLeft": 11,
           "capacity": 20,
           "bookingURL": "https://momence.com/s/141826251",
           "kind": "class"
@@ -916,7 +872,7 @@
           "start": "2026-12-31T12:00:00-05:00",
           "end": "2026-12-31T13:00:00-05:00",
           "instructor": "Marge Dunn",
-          "spotsLeft": 18,
+          "spotsLeft": 14,
           "capacity": 20,
           "bookingURL": "https://momence.com/s/141834001",
           "kind": "class"
@@ -960,7 +916,7 @@
           "start": "2027-01-02T10:00:00-05:00",
           "end": "2027-01-02T11:00:00-05:00",
           "instructor": "JuAn Song",
-          "spotsLeft": 21,
+          "spotsLeft": 20,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141926597",
           "kind": "class"
@@ -1004,7 +960,7 @@
           "start": "2027-01-03T17:30:00-05:00",
           "end": "2027-01-03T18:30:00-05:00",
           "instructor": "Marta Von Kraus",
-          "spotsLeft": 25,
+          "spotsLeft": 24,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/142826650",
           "kind": "class"
@@ -1118,6 +1074,72 @@
           "capacity": 25,
           "bookingURL": "https://momence.com/s/142092279",
           "kind": "class"
+        },
+        {
+          "id": "nyc/dou-yoga/142098939",
+          "name": "Yin & Restore",
+          "start": "2027-01-05T19:45:00-05:00",
+          "end": "2027-01-05T20:45:00-05:00",
+          "instructor": "Jolene Festa",
+          "spotsLeft": 25,
+          "capacity": 25,
+          "bookingURL": "https://momence.com/s/142098939",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/dou-yoga/144614440",
+          "name": "Rise & Shine",
+          "start": "2027-01-06T08:00:00-05:00",
+          "end": "2027-01-06T09:00:00-05:00",
+          "instructor": "Emanuela Colella",
+          "spotsLeft": 16,
+          "capacity": 20,
+          "bookingURL": "https://momence.com/s/144614440",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/dou-yoga/140123893",
+          "name": "Family Yoga",
+          "start": "2027-01-06T10:00:00-05:00",
+          "end": "2027-01-06T11:00:00-05:00",
+          "instructor": "Jolene Festa",
+          "spotsLeft": 20,
+          "capacity": 20,
+          "bookingURL": "https://momence.com/s/140123893",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/dou-yoga/129762455",
+          "name": "Mindful Pilates",
+          "start": "2027-01-06T12:00:00-05:00",
+          "end": "2027-01-06T13:00:00-05:00",
+          "instructor": "Tye Trondson",
+          "spotsLeft": 20,
+          "capacity": 20,
+          "bookingURL": "https://momence.com/s/129762455",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/dou-yoga/142156991",
+          "name": "EmPower Flow",
+          "start": "2027-01-06T17:00:00-05:00",
+          "end": "2027-01-06T18:00:00-05:00",
+          "instructor": "Lindsay McLaughin",
+          "spotsLeft": 20,
+          "capacity": 20,
+          "bookingURL": "https://momence.com/s/142156991",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/dou-yoga/142161345",
+          "name": "Mindful Vinyasa",
+          "start": "2027-01-06T18:30:00-05:00",
+          "end": "2027-01-06T19:30:00-05:00",
+          "instructor": "Kate Lieberman",
+          "spotsLeft": 25,
+          "capacity": 25,
+          "bookingURL": "https://momence.com/s/142161345",
+          "kind": "class"
         }
       ]
     },
@@ -1135,67 +1157,12 @@
       "openGym": [],
       "sessions": [
         {
-          "id": "nyc/ishta-yoga/146559657",
-          "name": "Evening Flow + Yin",
-          "start": "2026-12-29T19:35:00-05:00",
-          "end": "2026-12-29T20:50:00-05:00",
-          "instructor": "Celine Guillaume",
-          "spotsLeft": 22,
-          "capacity": 25,
-          "bookingURL": "https://momence.com/s/146559657",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/ishta-yoga/146588938",
-          "name": "All Levels",
-          "start": "2026-12-30T09:00:00-05:00",
-          "end": "2026-12-30T10:00:00-05:00",
-          "instructor": "Amy Coombs",
-          "spotsLeft": 25,
-          "capacity": 25,
-          "bookingURL": "https://momence.com/s/146588938",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/ishta-yoga/128464887",
-          "name": "All Levels with Yoga Nidra",
-          "start": "2026-12-30T12:30:00-05:00",
-          "end": "2026-12-30T13:45:00-05:00",
-          "instructor": "Amanda Fuller",
-          "spotsLeft": 19,
-          "capacity": 28,
-          "bookingURL": "https://momence.com/s/128464887",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/ishta-yoga/128469396",
-          "name": "Restorative",
-          "start": "2026-12-30T14:00:00-05:00",
-          "end": "2026-12-30T15:00:00-05:00",
-          "instructor": "Cathy Lilly",
-          "spotsLeft": 19,
-          "capacity": 22,
-          "bookingURL": "https://momence.com/s/128469396",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/ishta-yoga/128479547",
-          "name": "Flow + Restore",
-          "start": "2026-12-30T18:15:00-05:00",
-          "end": "2026-12-30T19:15:00-05:00",
-          "instructor": "Phil Schuster",
-          "spotsLeft": 21,
-          "capacity": 25,
-          "bookingURL": "https://momence.com/s/128479547",
-          "kind": "class"
-        },
-        {
           "id": "nyc/ishta-yoga/128487608",
           "name": "Stretch + Restore with Sound Bath",
           "start": "2026-12-30T19:30:00-05:00",
           "end": "2026-12-30T20:30:00-05:00",
           "instructor": "Elena Skovorodko",
-          "spotsLeft": 19,
+          "spotsLeft": 15,
           "capacity": 22,
           "bookingURL": "https://momence.com/s/128487608",
           "kind": "class"
@@ -1217,7 +1184,7 @@
           "start": "2026-12-31T09:30:00-05:00",
           "end": "2026-12-31T10:30:00-05:00",
           "instructor": "Kelly Eudailey",
-          "spotsLeft": 16,
+          "spotsLeft": 12,
           "capacity": 22,
           "bookingURL": "https://momence.com/s/128542468",
           "kind": "class"
@@ -1228,7 +1195,7 @@
           "start": "2026-12-31T11:00:00-05:00",
           "end": "2026-12-31T12:00:00-05:00",
           "instructor": "Peter Ferko",
-          "spotsLeft": 21,
+          "spotsLeft": 20,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/128544621",
           "kind": "class"
@@ -1239,7 +1206,7 @@
           "start": "2026-12-31T12:30:00-05:00",
           "end": "2026-12-31T13:30:00-05:00",
           "instructor": "Peter Ferko",
-          "spotsLeft": 20,
+          "spotsLeft": 22,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/128547751",
           "kind": "class"
@@ -1272,7 +1239,7 @@
           "start": "2027-01-02T11:15:00-05:00",
           "end": "2027-01-02T12:15:00-05:00",
           "instructor": "Peter Ferko",
-          "spotsLeft": 22,
+          "spotsLeft": 21,
           "capacity": 28,
           "bookingURL": "https://momence.com/s/128667488",
           "kind": "class"
@@ -1316,7 +1283,7 @@
           "start": "2027-01-03T18:30:00-05:00",
           "end": "2027-01-03T19:30:00-05:00",
           "instructor": "Stephen Mark",
-          "spotsLeft": 21,
+          "spotsLeft": 20,
           "capacity": 22,
           "bookingURL": "https://momence.com/s/128707417",
           "kind": "class"
@@ -1430,6 +1397,61 @@
           "capacity": 28,
           "bookingURL": "https://momence.com/s/128842687",
           "kind": "class"
+        },
+        {
+          "id": "nyc/ishta-yoga/147026111",
+          "name": "Evening Flow + Yin",
+          "start": "2027-01-05T19:35:00-05:00",
+          "end": "2027-01-05T20:50:00-05:00",
+          "instructor": "Celine Guillaume",
+          "spotsLeft": 25,
+          "capacity": 25,
+          "bookingURL": "https://momence.com/s/147026111",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/ishta-yoga/147049809",
+          "name": "All Levels",
+          "start": "2027-01-06T09:00:00-05:00",
+          "end": "2027-01-06T10:00:00-05:00",
+          "instructor": "Amy Coombs",
+          "spotsLeft": 25,
+          "capacity": 25,
+          "bookingURL": "https://momence.com/s/147049809",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/ishta-yoga/128914761",
+          "name": "All Levels with Yoga Nidra",
+          "start": "2027-01-06T12:30:00-05:00",
+          "end": "2027-01-06T13:45:00-05:00",
+          "instructor": "Amit Pasman",
+          "spotsLeft": 25,
+          "capacity": 28,
+          "bookingURL": "https://momence.com/s/128914761",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/ishta-yoga/128921882",
+          "name": "Restorative",
+          "start": "2027-01-06T14:00:00-05:00",
+          "end": "2027-01-06T15:00:00-05:00",
+          "instructor": "Corinne Tocmacov",
+          "spotsLeft": 20,
+          "capacity": 22,
+          "bookingURL": "https://momence.com/s/128921882",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/ishta-yoga/128938185",
+          "name": "Flow + Restore",
+          "start": "2027-01-06T18:15:00-05:00",
+          "end": "2027-01-06T19:15:00-05:00",
+          "instructor": "Phil Schuster",
+          "spotsLeft": 20,
+          "capacity": 25,
+          "bookingURL": "https://momence.com/s/128938185",
+          "kind": "class"
         }
       ]
     },
@@ -1447,67 +1469,12 @@
       "openGym": [],
       "sessions": [
         {
-          "id": "nyc/real-pilates-tribeca/144562813",
-          "name": "4-Real: Tower",
-          "start": "2026-12-30T07:00:00-05:00",
-          "end": "2026-12-30T07:50:00-05:00",
-          "instructor": "Rob Denton",
-          "spotsLeft": 4,
-          "capacity": 4,
-          "bookingURL": "https://momence.com/s/144562813",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/real-pilates-tribeca/128458704",
-          "name": "Reformer",
-          "start": "2026-12-30T10:00:00-05:00",
-          "end": "2026-12-30T10:45:00-05:00",
-          "instructor": "Keykey Gu",
-          "spotsLeft": 0,
-          "capacity": 6,
-          "bookingURL": "https://momence.com/s/128458704",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/real-pilates-tribeca/127356113",
-          "name": "Tower",
-          "start": "2026-12-30T13:00:00-05:00",
-          "end": "2026-12-30T13:50:00-05:00",
-          "instructor": "Victoria Batha",
-          "spotsLeft": 1,
-          "capacity": 11,
-          "bookingURL": "https://momence.com/s/127356113",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/real-pilates-tribeca/128475770",
-          "name": "Reformer",
-          "start": "2026-12-30T17:15:00-05:00",
-          "end": "2026-12-30T18:00:00-05:00",
-          "instructor": "Vasilisa Mikhaylyuk",
-          "spotsLeft": 7,
-          "capacity": 8,
-          "bookingURL": "https://momence.com/s/128475770",
-          "kind": "class"
-        },
-        {
-          "id": "nyc/real-pilates-tribeca/130659689",
-          "name": "Tower",
-          "start": "2026-12-30T18:00:00-05:00",
-          "end": "2026-12-30T18:45:00-05:00",
-          "instructor": "Jinju Hong",
-          "spotsLeft": 7,
-          "capacity": 8,
-          "bookingURL": "https://momence.com/s/130659689",
-          "kind": "class"
-        },
-        {
           "id": "nyc/real-pilates-tribeca/134940026",
           "name": "Tower",
           "start": "2026-12-31T09:00:00-05:00",
           "end": "2026-12-31T09:45:00-05:00",
           "instructor": "Brittany Johnson",
-          "spotsLeft": 6,
+          "spotsLeft": 4,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/134940026",
           "kind": "class"
@@ -1518,7 +1485,7 @@
           "start": "2026-12-31T10:00:00-05:00",
           "end": "2026-12-31T10:50:00-05:00",
           "instructor": "Brittany Johnson",
-          "spotsLeft": 3,
+          "spotsLeft": 4,
           "capacity": 4,
           "bookingURL": "https://momence.com/s/128543012",
           "kind": "class"
@@ -1529,7 +1496,7 @@
           "start": "2027-01-02T09:00:00-05:00",
           "end": "2027-01-02T09:45:00-05:00",
           "instructor": "Jinju Hong",
-          "spotsLeft": 8,
+          "spotsLeft": 6,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/128662973",
           "kind": "class"
@@ -1573,7 +1540,7 @@
           "start": "2027-01-03T11:00:00-05:00",
           "end": "2027-01-03T11:45:00-05:00",
           "instructor": "Jenavieve Adams",
-          "spotsLeft": 2,
+          "spotsLeft": 0,
           "capacity": 8,
           "bookingURL": "https://momence.com/s/133680688",
           "kind": "class"
@@ -1675,6 +1642,50 @@
           "spotsLeft": 4,
           "capacity": 5,
           "bookingURL": "https://momence.com/s/128841744",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/real-pilates-tribeca/128902026",
+          "name": "Reformer",
+          "start": "2027-01-06T10:00:00-05:00",
+          "end": "2027-01-06T10:45:00-05:00",
+          "instructor": "Keykey Gu",
+          "spotsLeft": 4,
+          "capacity": 6,
+          "bookingURL": "https://momence.com/s/128902026",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/real-pilates-tribeca/144616518",
+          "name": "Tower",
+          "start": "2027-01-06T13:00:00-05:00",
+          "end": "2027-01-06T13:50:00-05:00",
+          "instructor": "Melissa Castro Schmidt",
+          "spotsLeft": 11,
+          "capacity": 11,
+          "bookingURL": "https://momence.com/s/144616518",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/real-pilates-tribeca/128933806",
+          "name": "Reformer",
+          "start": "2027-01-06T17:15:00-05:00",
+          "end": "2027-01-06T18:00:00-05:00",
+          "instructor": "Vasilisa Mikhaylyuk",
+          "spotsLeft": 7,
+          "capacity": 8,
+          "bookingURL": "https://momence.com/s/128933806",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/real-pilates-tribeca/130659687",
+          "name": "Tower",
+          "start": "2027-01-06T18:00:00-05:00",
+          "end": "2027-01-06T18:45:00-05:00",
+          "instructor": "Jinju Hong",
+          "spotsLeft": 8,
+          "capacity": 8,
+          "bookingURL": "https://momence.com/s/130659687",
           "kind": "class"
         }
       ]
@@ -1910,6 +1921,61 @@
           "spotsLeft": 1,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/131012432",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/2nd-story-pilates-yoga/131012593",
+          "name": "Sunrise 45: Vinyasa Yoga",
+          "start": "2027-01-06T07:00:00-05:00",
+          "end": "2027-01-06T07:45:00-05:00",
+          "instructor": "Annamaria Santamaria",
+          "spotsLeft": 5,
+          "capacity": 11,
+          "bookingURL": "https://momence.com/s/131012593",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/2nd-story-pilates-yoga/130951650",
+          "name": "Intermediate Vinyasa Yoga",
+          "start": "2027-01-06T08:00:00-05:00",
+          "end": "2027-01-06T09:15:00-05:00",
+          "instructor": "Elaine O’Brien",
+          "spotsLeft": 0,
+          "capacity": 11,
+          "bookingURL": "https://momence.com/s/130951650",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/2nd-story-pilates-yoga/130951771",
+          "name": "Pilates Equipment For Seniors",
+          "start": "2027-01-06T10:30:00-05:00",
+          "end": "2027-01-06T11:30:00-05:00",
+          "instructor": "Noel MacDuffie",
+          "spotsLeft": 1,
+          "capacity": 4,
+          "bookingURL": "https://momence.com/s/130951771",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/2nd-story-pilates-yoga/131012662",
+          "name": "Pilates Springboard Flow",
+          "start": "2027-01-06T17:15:00-05:00",
+          "end": "2027-01-06T18:15:00-05:00",
+          "instructor": "Sandy Tillett",
+          "spotsLeft": 2,
+          "capacity": 4,
+          "bookingURL": "https://momence.com/s/131012662",
+          "kind": "class"
+        },
+        {
+          "id": "nyc/2nd-story-pilates-yoga/131012775",
+          "name": "Pilates Mat: Core Integration",
+          "start": "2027-01-06T18:30:00-05:00",
+          "end": "2027-01-06T19:30:00-05:00",
+          "instructor": "Sandy Tillett",
+          "spotsLeft": 0,
+          "capacity": 11,
+          "bookingURL": "https://momence.com/s/131012775",
           "kind": "class"
         }
       ]
