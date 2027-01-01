@@ -7,7 +7,7 @@
     "lon": -73.9866
   },
   "radiusKm": 30.0,
-  "generatedAt": "2027-01-01T12:43:36+00:00",
+  "generatedAt": "2027-01-01T22:13:51+00:00",
   "venues": [
     {
       "id": "nyc/physique-57-soho",
@@ -28,7 +28,7 @@
           "start": "2027-01-01T09:30:00-05:00",
           "end": "2027-01-01T10:30:00-05:00",
           "instructor": "Jessie Potter",
-          "spotsLeft": 13,
+          "spotsLeft": 12,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147196134",
           "kind": "class"
@@ -39,7 +39,7 @@
           "start": "2027-01-02T09:00:00-05:00",
           "end": "2027-01-02T10:00:00-05:00",
           "instructor": "Kerrie Melissaratos",
-          "spotsLeft": 21,
+          "spotsLeft": 19,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147232817",
           "kind": "class"
@@ -61,7 +61,7 @@
           "start": "2027-01-02T12:00:00-05:00",
           "end": "2027-01-02T13:00:00-05:00",
           "instructor": "Kerrie Melissaratos",
-          "spotsLeft": 13,
+          "spotsLeft": 10,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147241475",
           "kind": "class"
@@ -116,7 +116,7 @@
           "start": "2027-01-04T09:30:00-05:00",
           "end": "2027-01-04T10:30:00-05:00",
           "instructor": "Megan Dillon",
-          "spotsLeft": 26,
+          "spotsLeft": 25,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147310124",
           "kind": "class"
@@ -127,7 +127,7 @@
           "start": "2027-01-04T10:45:00-05:00",
           "end": "2027-01-04T11:45:00-05:00",
           "instructor": "Megan Dillon",
-          "spotsLeft": 25,
+          "spotsLeft": 24,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147312680",
           "kind": "class"
@@ -137,8 +137,8 @@
           "name": "Physique Barre",
           "start": "2027-01-04T17:30:00-05:00",
           "end": "2027-01-04T18:30:00-05:00",
-          "instructor": "Grace Crugnale",
-          "spotsLeft": 27,
+          "instructor": "Katie McConaughy",
+          "spotsLeft": 26,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147698720",
           "kind": "class"
@@ -148,7 +148,7 @@
           "name": "Physique Barre",
           "start": "2027-01-04T18:30:00-05:00",
           "end": "2027-01-04T19:30:00-05:00",
-          "instructor": "Grace Crugnale",
+          "instructor": "Katie McConaughy",
           "spotsLeft": 23,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147336755",
@@ -182,7 +182,7 @@
           "start": "2027-01-05T09:30:00-05:00",
           "end": "2027-01-05T10:30:00-05:00",
           "instructor": "Torrey Harada",
-          "spotsLeft": 26,
+          "spotsLeft": 25,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147368691",
           "kind": "class"
@@ -215,7 +215,7 @@
           "start": "2027-01-05T18:15:00-05:00",
           "end": "2027-01-05T19:15:00-05:00",
           "instructor": "Emma Smith",
-          "spotsLeft": 18,
+          "spotsLeft": 17,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147393299",
           "kind": "class"
@@ -226,7 +226,7 @@
           "start": "2027-01-06T08:15:00-05:00",
           "end": "2027-01-06T09:15:00-05:00",
           "instructor": "Megan Dillon",
-          "spotsLeft": 24,
+          "spotsLeft": 23,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147426557",
           "kind": "class"
@@ -237,7 +237,7 @@
           "start": "2027-01-06T09:30:00-05:00",
           "end": "2027-01-06T10:30:00-05:00",
           "instructor": "Megan Dillon",
-          "spotsLeft": 27,
+          "spotsLeft": 25,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147433566",
           "kind": "class"
@@ -248,7 +248,7 @@
           "start": "2027-01-06T10:45:00-05:00",
           "end": "2027-01-06T11:45:00-05:00",
           "instructor": "Megan Dillon",
-          "spotsLeft": 26,
+          "spotsLeft": 24,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147435697",
           "kind": "class"
@@ -259,7 +259,7 @@
           "start": "2027-01-06T17:15:00-05:00",
           "end": "2027-01-06T18:15:00-05:00",
           "instructor": "Grace Crugnale",
-          "spotsLeft": 26,
+          "spotsLeft": 25,
           "capacity": 27,
           "bookingURL": "https://momence.com/s/147462248",
           "kind": "class"
@@ -303,7 +303,7 @@
           "start": "2027-01-07T09:30:00-05:00",
           "end": "2027-01-07T10:30:00-05:00",
           "instructor": "Torrey Harada",
-          "spotsLeft": 24,
+          "spotsLeft": 21,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147500251",
           "kind": "class"
@@ -336,7 +336,7 @@
           "start": "2027-01-07T18:30:00-05:00",
           "end": "2027-01-07T19:30:00-05:00",
           "instructor": "Jarred Bosch",
-          "spotsLeft": 22,
+          "spotsLeft": 21,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/148243773",
           "kind": "class"
@@ -362,7 +362,7 @@
           "start": "2027-01-01T14:00:00-05:00",
           "end": "2027-01-01T14:50:00-05:00",
           "instructor": "Gillian Tahajian",
-          "spotsLeft": 9,
+          "spotsLeft": 2,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/147310380",
           "kind": "class"
@@ -384,7 +384,7 @@
           "start": "2027-01-02T10:00:00-05:00",
           "end": "2027-01-02T10:50:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 10,
+          "spotsLeft": 4,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128664918",
           "kind": "class"
@@ -395,7 +395,7 @@
           "start": "2027-01-02T11:00:00-05:00",
           "end": "2027-01-02T11:50:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 13,
+          "spotsLeft": 10,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128667142",
           "kind": "class"
@@ -417,7 +417,7 @@
           "start": "2027-01-03T10:00:00-05:00",
           "end": "2027-01-03T10:50:00-05:00",
           "instructor": "Hayley Susino",
-          "spotsLeft": 11,
+          "spotsLeft": 13,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128692978",
           "kind": "class"
@@ -428,7 +428,7 @@
           "start": "2027-01-03T11:00:00-05:00",
           "end": "2027-01-03T11:50:00-05:00",
           "instructor": "Hayley Susino",
-          "spotsLeft": 12,
+          "spotsLeft": 10,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128694041",
           "kind": "class"
@@ -439,7 +439,7 @@
           "start": "2027-01-03T12:00:00-05:00",
           "end": "2027-01-03T12:50:00-05:00",
           "instructor": "Hayley Susino",
-          "spotsLeft": 12,
+          "spotsLeft": 11,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128696012",
           "kind": "class"
@@ -450,7 +450,7 @@
           "start": "2027-01-03T13:00:00-05:00",
           "end": "2027-01-03T13:50:00-05:00",
           "instructor": "Alexis Mosier",
-          "spotsLeft": 13,
+          "spotsLeft": 12,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/141191882",
           "kind": "class"
@@ -582,7 +582,7 @@
           "start": "2027-01-05T06:30:00-05:00",
           "end": "2027-01-05T07:20:00-05:00",
           "instructor": "Daniella Spillert",
-          "spotsLeft": 14,
+          "spotsLeft": 13,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128812133",
           "kind": "class"
@@ -648,7 +648,7 @@
           "start": "2027-01-05T16:30:00-05:00",
           "end": "2027-01-05T17:20:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 13,
+          "spotsLeft": 12,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128837625",
           "kind": "class"
@@ -670,7 +670,7 @@
           "start": "2027-01-05T18:30:00-05:00",
           "end": "2027-01-05T19:20:00-05:00",
           "instructor": "Anne Maung",
-          "spotsLeft": 14,
+          "spotsLeft": 13,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/128843248",
           "kind": "class"
@@ -813,7 +813,7 @@
           "start": "2027-01-07T07:30:00-05:00",
           "end": "2027-01-07T08:20:00-05:00",
           "instructor": "Colleen O'Connor",
-          "spotsLeft": 14,
+          "spotsLeft": 13,
           "capacity": 14,
           "bookingURL": "https://momence.com/s/129016851",
           "kind": "class"
@@ -916,7 +916,7 @@
           "start": "2027-01-01T12:00:00-05:00",
           "end": "2027-01-01T13:00:00-05:00",
           "instructor": "Jolene Festa",
-          "spotsLeft": 15,
+          "spotsLeft": 12,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/147274785",
           "kind": "class"
@@ -927,7 +927,7 @@
           "start": "2027-01-01T17:00:00-05:00",
           "end": "2027-01-01T18:00:00-05:00",
           "instructor": "Hanne Larsen",
-          "spotsLeft": 19,
+          "spotsLeft": 13,
           "capacity": 20,
           "bookingURL": "https://momence.com/s/147075990",
           "kind": "class"
@@ -949,7 +949,7 @@
           "start": "2027-01-02T10:00:00-05:00",
           "end": "2027-01-02T11:00:00-05:00",
           "instructor": "JuAn Song",
-          "spotsLeft": 19,
+          "spotsLeft": 18,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141926597",
           "kind": "class"
@@ -960,7 +960,7 @@
           "start": "2027-01-02T11:30:00-05:00",
           "end": "2027-01-02T12:30:00-05:00",
           "instructor": "Carrie Rich",
-          "spotsLeft": 23,
+          "spotsLeft": 20,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141930135",
           "kind": "class"
@@ -971,7 +971,7 @@
           "start": "2027-01-03T10:00:00-05:00",
           "end": "2027-01-03T11:00:00-05:00",
           "instructor": "Leslie Sisomboune",
-          "spotsLeft": 24,
+          "spotsLeft": 23,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/141956658",
           "kind": "class"
@@ -1272,7 +1272,7 @@
           "start": "2027-01-02T09:45:00-05:00",
           "end": "2027-01-02T10:45:00-05:00",
           "instructor": "Peter Ferko",
-          "spotsLeft": 22,
+          "spotsLeft": 20,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/128664502",
           "kind": "class"
@@ -1283,7 +1283,7 @@
           "start": "2027-01-02T11:15:00-05:00",
           "end": "2027-01-02T12:15:00-05:00",
           "instructor": "Peter Ferko",
-          "spotsLeft": 21,
+          "spotsLeft": 19,
           "capacity": 28,
           "bookingURL": "https://momence.com/s/128667488",
           "kind": "class"
@@ -1415,7 +1415,7 @@
           "start": "2027-01-05T12:30:00-05:00",
           "end": "2027-01-05T13:45:00-05:00",
           "instructor": "Wendy Newton",
-          "spotsLeft": 25,
+          "spotsLeft": 24,
           "capacity": 25,
           "bookingURL": "https://momence.com/s/128826214",
           "kind": "class"
@@ -1606,7 +1606,7 @@
           "start": "2027-01-02T09:00:00-05:00",
           "end": "2027-01-02T09:45:00-05:00",
           "instructor": "Jinju Hong",
-          "spotsLeft": 6,
+          "spotsLeft": 2,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/128662973",
           "kind": "class"
@@ -1639,7 +1639,7 @@
           "start": "2027-01-03T10:00:00-05:00",
           "end": "2027-01-03T10:45:00-05:00",
           "instructor": "Jenavieve Adams",
-          "spotsLeft": 8,
+          "spotsLeft": 4,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/133680612",
           "kind": "class"
@@ -1661,7 +1661,7 @@
           "start": "2027-01-03T12:00:00-05:00",
           "end": "2027-01-03T12:45:00-05:00",
           "instructor": "Shivani Srivastava",
-          "spotsLeft": 8,
+          "spotsLeft": 7,
           "capacity": 10,
           "bookingURL": "https://momence.com/s/128695569",
           "kind": "class"
@@ -1683,7 +1683,7 @@
           "start": "2027-01-04T09:00:00-05:00",
           "end": "2027-01-04T09:45:00-05:00",
           "instructor": "Payton Burcham",
-          "spotsLeft": 7,
+          "spotsLeft": 6,
           "capacity": 8,
           "bookingURL": "https://momence.com/s/148377349",
           "kind": "class"
@@ -1771,7 +1771,7 @@
           "start": "2027-01-06T13:00:00-05:00",
           "end": "2027-01-06T13:50:00-05:00",
           "instructor": "Melissa Castro Schmidt",
-          "spotsLeft": 10,
+          "spotsLeft": 9,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/144616518",
           "kind": "class"
@@ -1885,7 +1885,7 @@
           "start": "2027-01-02T10:45:00-05:00",
           "end": "2027-01-02T11:45:00-05:00",
           "instructor": "Jo C",
-          "spotsLeft": 3,
+          "spotsLeft": 1,
           "capacity": 4,
           "bookingURL": "https://momence.com/s/131013600",
           "kind": "class"
@@ -1995,7 +1995,7 @@
           "start": "2027-01-04T18:30:00-05:00",
           "end": "2027-01-04T19:30:00-05:00",
           "instructor": "Molly McGaughran",
-          "spotsLeft": 4,
+          "spotsLeft": 5,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/130949017",
           "kind": "class"
@@ -2006,7 +2006,7 @@
           "start": "2027-01-05T07:00:00-05:00",
           "end": "2027-01-05T07:45:00-05:00",
           "instructor": "Elaine O’Brien",
-          "spotsLeft": 6,
+          "spotsLeft": 5,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/130945570",
           "kind": "class"
@@ -2072,7 +2072,7 @@
           "start": "2027-01-05T18:30:00-05:00",
           "end": "2027-01-05T19:30:00-05:00",
           "instructor": "Joshua Gonzalez",
-          "spotsLeft": 1,
+          "spotsLeft": 2,
           "capacity": 11,
           "bookingURL": "https://momence.com/s/131012432",
           "kind": "class"
@@ -2105,7 +2105,7 @@
           "start": "2027-01-06T10:30:00-05:00",
           "end": "2027-01-06T11:30:00-05:00",
           "instructor": "Noel MacDuffie",
-          "spotsLeft": 1,
+          "spotsLeft": 0,
           "capacity": 4,
           "bookingURL": "https://momence.com/s/130951771",
           "kind": "class"
@@ -2116,7 +2116,7 @@
           "start": "2027-01-06T17:15:00-05:00",
           "end": "2027-01-06T18:15:00-05:00",
           "instructor": "Sandy Tillett",
-          "spotsLeft": 2,
+          "spotsLeft": 1,
           "capacity": 4,
           "bookingURL": "https://momence.com/s/131012662",
           "kind": "class"
